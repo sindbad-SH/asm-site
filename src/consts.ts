@@ -379,7 +379,7 @@ export type Relationship = {
  * AA link on the site.
  */
 export const AA_PORTFOLIO =
-  "https://www.amazingaerial.com/search/en/1/0x7B22736561726368626172223A22222C226F726465726D6F6465223A2232222C226F726465726279223A2231222C226D6F6D616E65742D69645F75736572223A22323838227D";
+  "https://www.amazingaerial.com/photographers/sindbad-horizon";   // 2026-11-26: Amazing Aerial's new site; the old /search/... link 404s
 
 // PARTNER-LOGO RULE (R3.2, operator-directed):
 //  • Amazing Aerial — REAL logo allowed on: gallery watermarks, the AA funnel card/button,
